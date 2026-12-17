@@ -1,6 +1,11 @@
+!!!THIS IS NOT A STANDARD PROJECT!!!
+This is just a test of local LLM performance, it has nothing to do with a human programming, everything here (but this three lines in the beginning), including readme is AI generated.
+This was created to test how does local LLM function on a standard, not too strong gaming computer (RTX 4070 has less VRAM than other gaming GPUs used nowadays)
+
+==================================================
 TaskFlow — Local AI Coding Experiment
 
-Fully AI-generated application under human supervision.
+!!!Fully AI-generated application!!!
 
 An experiment evaluating the autonomous software engineering capabilities of a locally hosted LLM on consumer-grade hardware.
 
