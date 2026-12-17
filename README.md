@@ -3,6 +3,7 @@ This is just a test of local LLM performance, it has nothing to do with a human 
 This was created to test how does local LLM function on a standard, not too strong gaming computer (RTX 4070 has less VRAM than other gaming GPUs used nowadays)
 
 ==================================================
+
 TaskFlow — Local AI Coding Experiment
 
 !!!Fully AI-generated application!!!
