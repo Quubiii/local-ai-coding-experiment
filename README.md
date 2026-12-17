@@ -26,14 +26,29 @@ Context	65,536 tokens
 Reasoning	High
 Generation speed	37–38 tokens/s
 
-Initial results
+Initial Results
 
-* Backend generated in approximately 24 minutes.
-* 73 backend tests passed according to the agent’s report.
-* Full-stack application generated using FastAPI, SQLite, React and TypeScript.
-* Automatic context compaction during long-running tasks.
-* No paid cloud LLM API usage.
-* Integration issues observed during manual evaluation.
+|Metric                      |Result                    |
+|----------------------------|--------------------------|
+|Backend development time    |24m 01s                   |
+|Frontend development time   |58m 24s                   |
+|Total development time      |1h 22m 25s                |
+|Backend generation speed    |37.1 tokens/s             |
+|Frontend generation speed   |37.0 tokens/s             |
+|Backend tests               |73 passed (agent-reported)|
+|Context window              |65,536 tokens             |
+|Automatic context compaction|Successful                |
+|Cloud LLM API cost          |$0                        |
+
+Observations
+
+• Successfully generated a full-stack application using a local LLM on consumer-grade hardware.
+• The agent autonomously created files, installed dependencies, implemented features and wrote automated tests.
+• Multiple context compaction cycles allowed the agent to continue development beyond the initial context window.
+• Frontend-to-backend integration issues were observed during manual evaluation.
+• The application was generated entirely by AI under human supervision.
+
+Development times are reported by OpenCode and exclude infrastructure setup and manual evaluation.
 
 Human involvement
 
