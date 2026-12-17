@@ -43,9 +43,13 @@ Initial Results
 Observations
 
 • Successfully generated a full-stack application using a local LLM on consumer-grade hardware.
+
 • The agent autonomously created files, installed dependencies, implemented features and wrote automated tests.
+
 • Multiple context compaction cycles allowed the agent to continue development beyond the initial context window.
+
 • Frontend-to-backend integration issues were observed during manual evaluation.
+
 • The application was generated entirely by AI under human supervision.
 
 Development times are reported by OpenCode and exclude infrastructure setup and manual evaluation.
